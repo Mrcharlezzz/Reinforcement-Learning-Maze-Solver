@@ -1,0 +1,25 @@
+# course config files
+*.yaml
+
+# gradle
+.gradle/
+build
+
+# idea config
+.idea
+
+# md files except README
+*.md
+!README.md
+
+# excluded lessons
+About/
+Theory/
+
+# included lessons
+practice/*/
+practice/task/*/
+
+!/practice/task/
+!/practice/task/src/
+
